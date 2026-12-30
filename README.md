@@ -2,6 +2,9 @@
 
 This repository provides the dataset used for training and testing a supervised neural network for PAPR reduction in OFDM systems.
 
+The dataset is also published in Redape, the research data repository of Embrapa:  
+[DOI: 10.48432/EIEHMR](https://doi.org/10.48432/EIEHMR)
+
 ## Dataset Description
 - **OFDM symbols:** 1,000,000  
 - **Subcarriers:** 64  
@@ -29,4 +32,4 @@ For full details, see the paper:
 
 ## Code
 The implementation used in the paper is available at:  
-[https://github.com/BiaSabrina/PAPR-Reduction-Code](https://github.com/BiaSabrina/PAPR_Reduction_Code)
+[https://github.com/BiaSabrina/PAPR_Reduction_Code](https://github.com/BiaSabrina/PAPR_Reduction_Code)
